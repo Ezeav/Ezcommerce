@@ -5,8 +5,8 @@ let renderProducts = () => {
   let html = "";
 
   productsCar.forEach((producto) => {
-    html += `<div class="product-card">
-    <img src="${producto.src}" />
+    html += `<div">
+     <img class="product-card" src="${producto.imagen}" alt="${producto.nombre}" />
         <h3>${producto.nombre}</h3>
         <h5>${producto.precio}</h5>
       </div>`;

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Buzo",
+    "precio": "$15000",
+    "imagen": "img/buzo.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Remera",
+    "precio": "$10000",
+    "imagen": "img/remera.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Jean",
+    "precio": "$35000",
+    "imagen": "img/pantalon.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Camisa Boxy",
+    "precio": "$15000",
+    "imagen": "img/camisa.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Chaqueta",
+    "precio": "$50000",
+    "imagen": "img/chaqueta.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Gorra",
+    "precio": "$40000",
+    "imagen": "img/GORRA AZUL.jpg"
+  }
+]
