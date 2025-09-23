@@ -39,10 +39,12 @@ function addToCart(id) {
     };
     carrito.push(productoParaGuardar);
     localStorage.setItem("carrito", JSON.stringify(carrito));
+
     Swal.fire({
       title: "!Tu producto a sido agregado con extito!",
       text: "",
       icon: "success",
+      confirmButtonText: "Aceptar",
     });
   }
 }
